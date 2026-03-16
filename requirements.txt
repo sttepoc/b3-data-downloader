@@ -1,0 +1,7 @@
+flask
+flask-socketio
+selenium
+requests
+beautifulsoup4
+psutil
+eventlet

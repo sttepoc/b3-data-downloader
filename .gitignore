@@ -1,0 +1,73 @@
+# ======================
+# Python
+# ======================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Compiled extensions
+*.so
+
+# ======================
+# Virtual environments
+# ======================
+venv/
+.venv/
+env/
+
+# ======================
+# Logs
+# ======================
+logs/
+*.log
+
+# ======================
+# Downloaded data
+# ======================
+dados_cotacoes/
+dados_intrumentos/
+temp_download/
+
+# ======================
+# OS files
+# ======================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ======================
+# IDE / Editors
+# ======================
+.vscode/
+.idea/
+
+# ======================
+# Jupyter
+# ======================
+.ipynb_checkpoints/
+
+# ======================
+# Environment variables
+# ======================
+.env
+.env.local
+
+# ======================
+# Selenium / Drivers
+# ======================
+chromedriver.exe
+chromedriver
+
+# ======================
+# Build / Python dist
+# ======================
+build/
+dist/
+*.egg-info/
+
+# ======================
+# Cache
+# ======================
+.cache/
+.pytest_cache/
+.mypy_cache/
